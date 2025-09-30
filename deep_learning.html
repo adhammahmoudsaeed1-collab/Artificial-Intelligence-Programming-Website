@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التعلم العميق Deep Learning</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+body { font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background:#f7f8fc; margin:0; color:#333; line-height:1.7; }
+header { background: linear-gradient(90deg,#4e54c8,#8f94fb); color:white; padding:20px 0; text-align:center; }
+header h1 { margin:0; font-size:2.2em; }
+nav ul { list-style:none; display:flex; justify-content:center; gap:20px; margin-top:10px; padding:0; flex-wrap:wrap; }
+nav a { color:white; text-decoration:none; font-weight:bold; font-size:1.1em; }
+nav a:hover { text-decoration:underline; }
+.main { max-width:1000px; margin:40px auto; background:white; padding:40px; border-radius:20px; box-shadow:0 10px 30px rgba(0,0,0,0.1); }
+.main h2 { color:#4e54c8; margin-bottom:25px; text-align:center; font-size:1.8em; }
+.main h3 { color:#4e54c8; margin-top:30px; font-size:1.5em; }
+.main p { margin-bottom:20px; font-size:1.1em; }
+ul { margin-bottom:20px; padding-left:20px; }
+.next-articles { margin-top:30px; display:flex; gap:15px; flex-wrap:wrap; justify-content:center; }
+.next-articles a { text-decoration:none; color:white; background:#4e54c8; padding:12px 20px; border-radius:10px; transition:0.3s; font-weight:bold; }
+.next-articles a:hover { background:#3b40a4; }
+footer { background:#222; color:white; text-align:center; padding:25px 0; margin-top:50px; font-size:0.95em; }
+@media(max-width:900px){.main{padding:25px;}}
+</style>
+</head>
+<body>
+
+<header>
+<h1>التعلم العميق Deep Learning</h1>
+<nav>
+<ul>
+<li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+<li><a href="tutorials.html"><i class="fas fa-laptop-code"></i> الدروس</a></li>
+<li><a href="articles.html"><i class="fas fa-book"></i> المقالات</a></li>
+<li><a href="contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="main">
+<h2>مقدمة شاملة عن التعلم العميق</h2>
+<p>التعلم العميق (Deep Learning) هو فرع متقدم من تعلم الآلة Machine Learning يعتمد على الشبكات العصبية العميقة Neural Networks لتعليم الحواسيب كيفية التعرف على الأنماط المعقدة في البيانات الكبيرة والمعقدة. يتيح التعلم العميق إنشاء أنظمة ذكية تستطيع التعلم بشكل مستقل وتحليل البيانات بطريقة أكثر دقة وفعالية من الطرق التقليدية.</p>
+
+<h3>تاريخ التعلم العميق</h3>
+<p>بدأت فكرة الشبكات العصبية في الأربعينيات والخمسينيات من القرن الماضي، لكنها كانت محدودة بسبب قلة القدرة الحاسوبية. مع تطور الحواسيب وظهور البيانات الكبيرة Big Data، ظهرت القدرة على تدريب الشبكات العميقة التي تحتوي على طبقات عديدة Hidden Layers، مما أتاح إمكانيات غير مسبوقة في معالجة الصور، الصوت، والنصوص.</p>
+
+<h3>مكونات التعلم العميق</h3>
+<ul>
+<li><strong>الطبقة الإدخالية Input Layer:</strong> تستقبل البيانات الأولية من الصور أو النصوص أو الصوت.</li>
+<li><strong>الطبقات المخفية Hidden Layers:</strong> تقوم بتحويل البيانات ومعالجتها عبر عدة مستويات لاكتشاف الأنماط المعقدة.</li>
+<li><strong>طبقة الإخراج Output Layer:</strong> تعطي النتائج النهائية مثل التصنيف أو التنبؤ أو التعرف.</li>
+<li><strong>خوارزمية التدريب:</strong> تقوم بضبط أوزان الشبكة لتقليل الخطأ وتحسين الأداء.</li>
+<li><strong>دالة التكلفة Loss Function:</strong> تحدد مدى دقة النموذج.</li>
+</ul>
+
+<h3>التقنيات المستخدمة في التعلم العميق</h3>
+<ul>
+<li>الشبكات العصبية التلافيفية Convolutional Neural Networks (CNN) لمعالجة الصور والفيديو.</li>
+<li>الشبكات العصبية المتكررة Recurrent Neural Networks (RNN) لمعالجة النصوص والسلاسل الزمنية.</li>
+<li>Long Short-Term Memory (LSTM) لمعالجة تسلسل البيانات الطويل.</li>
+<li>Generative Adversarial Networks (GAN) لتوليد بيانات وصور جديدة.</li>
+<li>Deep Reinforcement Learning لتعليم الأنظمة الذكية كيفية اتخاذ القرارات في بيئات معقدة.</li>
+</ul>
+
+<h3>تطبيقات التعلم العميق</h3>
+<p>التعلم العميق يستخدم في العديد من المجالات العملية:</p>
+<ul>
+<li>التعرف على الصور والفيديوهات بدقة عالية.</li>
+<li>تحليل الصوت وتحويل الكلام إلى نص والعكس.</li>
+<li>الترجمة الآلية للنصوص باستخدام الشبكات العصبية.</li>
+<li>السيارات ذاتية القيادة وأنظمة المساعدة الذكية للسائق.</li>
+<li>الألعاب الذكية التي تتكيف مع أسلوب اللاعب.</li>
+<li>التشخيص الطبي وتحليل الأشعة والصور الطبية بدقة عالية.</li>
+<li>الروبوتات الذكية التي يمكنها التفاعل مع البيئة المحيطة.</li>
+<li>التسويق الذكي وتحليل سلوك العملاء باستخدام البيانات الكبيرة.</li>
+</ul>
+
+<h3>فوائد التعلم العميق</h3>
+<ul>
+<li>يتيح دقة أعلى في التنبؤ والتصنيف.</li>
+<li>يمكنه التعامل مع البيانات الكبيرة والمعقدة.</li>
+<li>يقلل الحاجة إلى التدخل البشري في عمليات التحليل.</li>
+<li>يساعد على اكتشاف الأنماط والعلاقات المخفية في البيانات.</li>
+<li>يسهم في تطوير أنظمة ذكية قادرة على التعلم المستمر.</li>
+</ul>
+
+<h3>نصائح للمبتدئين في التعلم العميق</h3>
+<ul>
+<li>ابدأ بتعلم أساسيات تعلم الآلة Machine Learning قبل التعمق.</li>
+<li>تعلم لغة Python لأنها الأكثر استخداماً في مشاريع AI وDeep Learning.</li>
+<li>جرب مكتبات التعلم العميق مثل TensorFlow وKeras وPyTorch.</li>
+<li>ابدأ بمشاريع صغيرة: تصنيف الصور، التعرف على الأرقام اليدوية، أو تحليل النصوص.</li>
+<li>تابع الدورات التعليمية والفيديوهات العملية لفهم كيفية بناء الشبكات العصبية.</li>
+<li>استخدم مجموعات بيانات مفتوحة لتجربة النماذج المختلفة.</li>
+<li>اقرأ أبحاث الذكاء الاصطناعي الحديثة لتواكب آخر التطورات.</li>
+<li>حافظ على الصبر والممارسة المستمرة لأن التعلم العميق يحتاج وقت وتجربة عملية.</li>
+</ul>
+
+<div class="next-articles">
+<a href="ai_basics.html">أساسيات الذكاء الاصطناعي</a>
+<a href="ai_article2.html">تعلم الآلة للمبتدئين</a>
+<a href="ai_article3.html">الشبكات العصبية</a>
+<a href="ai_article4.html">الذكاء الاصطناعي في الألعاب</a>
+<a href="ai_article5.html">تطبيقات الذكاء الاصطناعي اليومية</a>
+</div>
+
+</section>
+
+<footer>
+<p>جميع الحقوق محفوظة لـ أدهم محمود © 2025</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="ar">

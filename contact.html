@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>اتصل بنا</title>
+<link rel="stylesheet" href="style.css">
+<!-- أيقونات FontAwesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7f8fc;
+    margin: 0;
+    color: #333;
+}
+header {
+    background: linear-gradient(90deg,#4e54c8,#8f94fb);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 10px;
+    padding: 0;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Contact Section ===== */
+.contact-section {
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: center;
+}
+.contact-section h2 {
+    color: #4e54c8;
+    margin-bottom: 30px;
+    font-size: 2.2em;
+}
+.contact-icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.contact-icons a {
+    text-decoration: none;
+    color: white;
+    background: #4e54c8;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-size: 2em;
+    transition: 0.3s;
+    position: relative;
+}
+.contact-icons a:hover {
+    background: #3b40a4;
+    transform: scale(1.1);
+}
+.contact-icons a span {
+    position: absolute;
+    bottom: -25px;
+    background: #4e54c8;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 0.8em;
+    opacity: 0;
+    transition: 0.3s;
+    pointer-events: none;
+}
+.contact-icons a:hover span {
+    opacity: 1;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 50px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>اتصل بنا</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="articles.html"><i class="fas fa-book"></i> المقالات</a></li>
+            <li><a href="tutorials.html"><i class="fas fa-laptop-code"></i> الدروس</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="contact-section">
+    <h2>طرق التواصل معنا</h2>
+    <div class="contact-icons">
+        <a href="tel:01101158596">
+            <i class="fas fa-phone"></i>
+            <span>الهاتف: 01101158596</span>
+        </a>
+        <a href="https://wa.me/01101158596" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            <span>واتساب: 01101158596</span>
+        </a>
+        <a href="https://t.me/ADHAM20088" target="_blank">
+            <i class="fab fa-telegram"></i>
+            <span>تيليجرام: @ADHAM20088</span>
+        </a>
+        <a href="https://www.facebook.com/share/19MQEDaDmV/" target="_blank">
+            <i class="fab fa-facebook"></i>
+            <span>فيسبوك</span>
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>جميع الحقوق محفوظة لـ أدهم محمود © 2025</p>
+</footer>
+
+</body>
+</html>

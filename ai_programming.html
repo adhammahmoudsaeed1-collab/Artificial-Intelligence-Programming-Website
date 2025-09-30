@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الذكاء الاصطناعي والبرمجة</title>
+<style>
+/* الوضع الداكن */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', monospace;
+    background: #121212;
+    color: #fff;
+    overflow: hidden;
+}
+
+/* الخلفية للأكواد المتحركة */
+.background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #121212;
+    overflow: hidden;
+    z-index: -1;
+}
+
+/* الأكواد تتحرك لأعلى */
+.code-lines p {
+    color: #00ffcc;
+    font-size: 16px;
+    white-space: nowrap;
+    animation: moveUp 10s linear infinite;
+    opacity: 0.8;
+}
+
+.code-lines p:nth-child(1) { animation-delay: 0s; }
+.code-lines p:nth-child(2) { animation-delay: 1s; }
+.code-lines p:nth-child(3) { animation-delay: 2s; }
+.code-lines p:nth-child(4) { animation-delay: 3s; }
+.code-lines p:nth-child(5) { animation-delay: 4s; }
+.code-lines p:nth-child(6) { animation-delay: 5s; }
+.code-lines p:nth-child(7) { animation-delay: 6s; }
+.code-lines p:nth-child(8) { animation-delay: 7s; }
+.code-lines p:nth-child(9) { animation-delay: 8s; }
+.code-lines p:nth-child(10) { animation-delay: 9s; }
+
+@keyframes moveUp {
+    0% { transform: translateY(100vh); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translateY(-50vh); opacity: 0; }
+}
+
+/* محتوى الموقع */
+.content {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+h1 {
+    color: #00ffcc;
+    text-shadow: 0 0 10px #00ffcc;
+}
+
+p {
+    color: #ccc;
+    font-size: 18px;
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.8;
+}
+
+/* زر */
+button {
+    background: linear-gradient(45deg, #00ffcc, #0066ff);
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 15px #00ffcc;
+}
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #00ffcc;
+}
+</style>
+</head>
+<body>
+
+<div class="background">
+  <div class="code-lines">
+    <p>console.log("مرحبا بالعالم");</p>
+    <p>function greet(name) {</p>
+    <p>  return `مرحبًا ${name}`;</p>
+    <p>}</p>
+    <p>let user = "أدهم";</p>
+    <p>greet(user);</p>
+    <p>if(ai == true) {</p>
+    <p>  learn("AI and Programming");</p>
+    <p>}</p>
+    <p>console.log("تعلم البرمجة والذكاء الاصطناعي");</p>
+  </div>
+</div>
+
+<div class="content">
+  <h1>الذكاء الاصطناعي والبرمجة</h1>
+  <p>مرحبًا بك! استمتع بمظهر المبرمج الذي يكتب الأكواد على الشاشة، كل شيء Dark Mode وأكواد حية تتحرك بشكل مستمر.</p>
+  <button>ابدأ التعلم</button>
+</div>
+
+</body>
+</html>

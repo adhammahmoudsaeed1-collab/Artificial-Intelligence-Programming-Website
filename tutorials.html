@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الدروس - الذكاء الاصطناعي والبرمجة</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7f8fc;
+    margin: 0;
+    color: #333;
+}
+header {
+    background: linear-gradient(90deg,#4e54c8,#8f94fb);
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 10px;
+    padding: 0;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Tutorial Cards ===== */
+.sections {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 20px;
+}
+.card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    padding: 25px;
+    width: 300px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+.card h3 {
+    margin-bottom: 12px;
+    color: #4e54c8;
+}
+.card p {
+    color: #555;
+    font-size: 0.95em;
+    min-height: 60px;
+}
+.card a {
+    display: inline-block;
+    margin-top: 12px;
+    text-decoration: none;
+    color: white;
+    background: #4e54c8;
+    padding: 10px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.card a:hover {
+    background: #3b40a4;
+}
+
+/* Footer */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 50px;
+    font-size: 0.95em;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .sections {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>الدروس التعليمية</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="articles.html"><i class="fas fa-book"></i> المقالات</a></li>
+            <li><a href="tutorials.html"><i class="fas fa-laptop-code"></i> الدروس</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="sections">
+
+    <div class="card">
+        <h3>دورة Python للمبتدئين</h3>
+        <p>تعلم أساسيات لغة البرمجة Python مع أمثلة عملية لتطبيقها.</p>
+        <a href="python.html">ابدأ التعلم</a>
+    </div>
+
+    <div class="card">
+        <h3>JavaScript للمبتدئين</h3>
+        <p>ابدأ تعلم لغة JavaScript لإنشاء صفحات ويب تفاعلية.</p>
+        <a href="javascript.html">ابدأ التعلم</a>
+    </div>
+
+    <div class="card">
+        <h3>أساسيات الذكاء الاصطناعي</h3>
+        <p>تعرف على الذكاء الاصطناعي ومكوناته وأنواعه المختلفة.</p>
+        <a href="ai_basics.html">ابدأ التعلم</a>
+    </div>
+
+    <div class="card">
+        <h3>تعلم الآلة Machine Learning</h3>
+        <p>ابدأ رحلتك مع تعلم الآلة خطوة بخطوة مع مشاريع عملية.</p>
+        <a href="machine_learning.html">ابدأ التعلم</a>
+    </div>
+
+    <div class="card">
+        <h3>Deep Learning للشبكات العصبية</h3>
+        <p>تعرف على الشبكات العصبية العميقة وكيفية بناء موديلات فعالة.</p>
+        <a href="deep_learning.html">ابدأ التعلم</a>
+    </div>
+
+</section>
+
+<footer>
+    <p>جميع الحقوق محفوظة لـ أدهم محمود © 2025</p>
+</footer>
+
+</body>
+</html>

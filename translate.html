@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الذكاء الاصطناعي والبرمجة</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+/* ======= BODY ======= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background: #121212;
+    color: #fff;
+    transition: all 0.3s;
+}
+
+/* ======= HEADER ======= */
+header {
+    background: linear-gradient(90deg,#4e54c8,#8f94fb);
+    color: white;
+    padding: 25px 0;
+    text-align: center;
+}
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+header h1 span {
+    font-size: 0.6em;
+    font-weight: normal;
+    display: block;
+    margin-top: 5px;
+}
+.header-name {
+    text-align:center; 
+    margin-top:10px; 
+    font-size:1em; 
+    color:#fff; 
+    font-weight:bold;
+}
+.header-name span {
+    color:#ffd700;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 10px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: 0.3s;
+}
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ======= HERO ======= */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+.hero h2 {
+    font-size: 2.8em;
+    margin-bottom: 20px;
+    color: #00ffcc;
+}
+.hero p {
+    font-size: 1.2em;
+    color: #ccc;
+}
+
+/* ======= SECTIONS ======= */
+.sections {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px 20px;
+}
+.card {
+    background: #1e1e1e;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    padding: 25px;
+    width: 280px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(0,255,204,0.5);
+}
+.card i {
+    font-size: 3em;
+    color: #00ffcc;
+    margin-bottom: 15px;
+}
+.card h3 {
+    margin-bottom: 12px;
+    color: #00ffcc;
+}
+.card p {
+    color: #ccc;
+    font-size: 0.95em;
+}
+.card a {
+    display: inline-block;
+    margin-top: 12px;
+    text-decoration: none;
+    color: #fff;
+    background: #00ffcc;
+    padding: 10px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.card a:hover {
+    background: #00cc99;
+}
+
+/* ======= AI CHAT ======= */
+.ai-chat {
+    max-width: 700px;
+    margin: 50px auto;
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+.ai-chat h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #00ffcc;
+}
+#chat-box {
+    height: 320px;
+    overflow-y: auto;
+    border: 1px solid #333;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+    background: #121212;
+}
+#user-input {
+    width: 75%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    background: #1e1e1e;
+    color: #fff;
+}
+#send-btn {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #00ffcc;
+    color: black;
+    cursor: pointer;
+    margin-left: 5px;
+    transition: 0.3s;
+}
+#send-btn:hover {
+    background: #00cc99;
+}
+
+/* ======= TRANSLATE BUTTON ======= */
+.translate-btn {
+    display:block;
+    margin: 15px auto;
+    padding: 10px 20px;
+    font-size: 1em;
+    border:none;
+    border-radius:10px;
+    background:#ffd700;
+    color:#333;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+.translate-btn:hover {
+    background:#e6c200;
+}
+
+/* ======= FOOTER ======= */
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 50px;
+    font-size: 0.95em;
+}
+</style>
+</head>
+<body>
+
+<!-- زر الترجمة -->
+<button class="translate-btn" id="translate-btn">ترجمة / Translate</button>
+
+<header>
+    <h1>الذكاء الاصطناعي والبرمجة
+        <span>لذكاء الاصطناعي والبرمجة</span>
+    </h1>
+    <div class="header-name">
+        الموقع بإشراف المطور <span>أدهم</span>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+            <li><a href="articles.html"><i class="fas fa-book"></i> المقالات</a></li>
+            <li><a href="tutorials.html"><i class="fas fa-laptop-code"></i> الدروس</a></li>
+            <li><a href="contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>مرحبًا بك في عالم الذكاء الاصطناعي</h2>
+    <p>تعلم البرمجة واستكشف قوة الذكاء الاصطناعي مع مقالات ودروس تفاعلية وأدوات ذكية.</p>
+</section>
+
+<section class="sections">
+    <div class="card">
+        <i class="fas fa-robot"></i>
+        <h3>مقالات AI</h3>
+        <p>اكتشف أحدث المقالات حول الذكاء الاصطناعي وتطبيقاته العملية.</p>
+        <a href="articles.html">اقرأ المقالات</a>
+    </div>
+    <div class="card">
+        <i class="fas fa-code"></i>
+        <h3>دروس البرمجة</h3>
+        <p>ابدأ تعلم البرمجة والذكاء الاصطناعي خطوة بخطوة من البداية حتى الاحتراف.</p>
+        <a href="tutorials.html">ابدأ التعلم</a>
+    </div>
+    <div class="card">
+        <i class="fas fa-lightbulb"></i>
+        <h3>أفكار مشاريع AI</h3>
+        <p>تعرف على أفكار مشاريع عملية للذكاء الاصطناعي والتطبيقات الذكية.</p>
+        <a href="projects.html">استعرض المشاريع</a>
+    </div>
+</section>
+
+<section class="ai-chat">
+    <h2>تحدث مع مساعد الذكاء الاصطناعي</h2>
+    <div id="chat-box"></div>
+    <input type="text" id="user-input" placeholder="اكتب سؤالك هنا">
+    <button id="send-btn">إرسال</button>
+</section>
+
+<footer>
+    <p>جميع الحقوق محفوظة لـ أدهم محمود © 2025 | تحت إشراف المطور أدهم</p>
+</footer>
+
+<script>
+// شات AI وهمي
+document.getElementById('send-btn').addEventListener('click', function() {
+    const input = document.getElementById('user-input').value;
+    if(!input) return;
+    const chatBox = document.getElementById('chat-box');
+    chatBox.innerHTML += `<p><strong>أنت:</strong> ${input}</p>`;
+    chatBox.innerHTML += `<p><strong>AI:</strong> مرحبًا! يمكنني مساعدتك في تعلم الذكاء الاصطناعي والبرمجة.</p>`;
+    document.getElementById('user-input').value = '';
+    chatBox.scrollTop = chatBox.scrollHeight;
+});
+
+// زر الترجمة العربي ↔ الإنجليزي
+let isArabic = true;
+const arabicTexts = {
+    "الذكاء الاصطناعي والبرمجة": "Artificial Intelligence & Programming",
+    "لذكاء الاصطناعي والبرمجة": "For AI & Programming",
+    "الموقع بإشراف المطور": "Site supervised by developer",
+    "مرحبًا بك في عالم الذكاء الاصطناعي": "Welcome to the world of AI",
+    "تعلم البرمجة واستكشف قوة الذكاء الاصطناعي مع مقالات ودروس تفاعلية وأدوات ذكية.": "Learn programming and explore the power of AI with interactive articles, tutorials, and smart tools.",
+    "مقالات AI": "AI Articles",
+    "اكتشف أحدث المقالات حول الذكاء الاصطناعي وتطبيقاته العملية.": "Discover the latest articles about AI and its practical applications.",
+    "دروس البرمجة": "Programming Tutorials",
+    "ابدأ تعلم البرمجة والذكاء الاصطناعي خطوة بخطوة من البداية حتى الاحتراف.": "Start learning programming and AI step by step from beginner to professional.",
+    "أفكار مشاريع AI": "AI Project Ideas",
+    "تعرف على أفكار مشاريع عملية للذكاء الاصطناعي والتطبيقات الذكية.": "Explore practical AI project ideas and smart applications.",
+    "تحدث مع مساعد الذكاء الاصطناعي": "Talk to AI Assistant",
+    "اكتب سؤالك هنا": "Type your question here",
+    "إرسال": "Send",
+    "الرئيسية": "Home",
+    "المقالات": "Articles",
+    "الدروس": "Tutorials",
+    "اتصل بنا": "Contact Us",
+    "جميع الحقوق محفوظة لـ أدهم محمود © 2025 | تحت إشراف المطور أدهم": "All rights reserved to Adham Mahmoud © 2025 | Supervised by developer Adham"
+};
+
